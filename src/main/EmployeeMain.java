@@ -9,7 +9,6 @@ public class EmployeeMain {
         //datatype[] arrayName = new datatype[size]
         Employee[] employeeArray = new Employee[5];
         Scanner scanner = new Scanner(System.in);
-        Employee obj;
         for (int i = 0; i < employeeArray.length; i++) {
             System.out.println("Enter employee details");
             System.out.println("enter employee id");
@@ -23,7 +22,7 @@ public class EmployeeMain {
             double salary = scanner.nextDouble();
 
             //create employee object with the given values
-            obj = new Employee(id, name, email, salary);
+            Employee obj = new Employee(id, name, email, salary);
             employeeArray[i] = obj;
         }
 
